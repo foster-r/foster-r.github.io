@@ -4,7 +4,7 @@ title: Welcome
 permalink: /
 ---
 <div class="welcome-section">
-  <img src="/assets/images/profilepic.jpeg"
+  <img src="/assets/images/profilepic.jpg"
        alt="Portrait of Rachel Foster"
        class="profile-photo">
 
