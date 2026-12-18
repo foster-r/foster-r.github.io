@@ -88,7 +88,7 @@ permalink: /
 
         <strong>Research:</strong>
       <li>
-        Knot Theory Research
+        Knot Theory
       </li>
       
         <strong>Independent Study:</strong>
