@@ -1,3 +1,4 @@
+
 ---
 layout: page
 title: Welcome
@@ -14,6 +15,7 @@ permalink: /
          class="profile-photo">
 
     <div class="welcome-text">
+
       <h2>Hello, I'm Rachel Foster</h2>
 
       <p>
@@ -22,24 +24,24 @@ permalink: /
         undergraduate education.
       </p>
 
-        <p>
-    My interest in mathematics extends beyond the study of
-    individual concepts and techniques. I am drawn to the
-    ways mathematical ideas connect, the questions they
-    raise, and the different ways they can be understood
-    and communicated.
-  </p>
+      <p>
+        My interest in mathematics extends beyond the study of
+        individual concepts and techniques. I am drawn to the
+        ways mathematical ideas connect, the questions they
+        raise, and the different ways they can be understood
+        and communicated.
+      </p>
 
-  <p>
-    As I continue my undergraduate studies, I am interested
-    in deepening my understanding of mathematics through
-    coursework, independent exploration, and mathematical
-    inquiry.
-  </p>
+      <p>
+        As I continue my undergraduate studies, I am interested
+        in deepening my understanding of mathematics through
+        coursework, independent exploration, and mathematical
+        inquiry.
+      </p>
+
     </div>
 
   </section>
-
 
   <!-- RIGHT COLUMN: Mathematical Interests -->
   <section class="interests-section">
@@ -67,34 +69,30 @@ permalink: /
         more welcoming and accessible to students from
         different backgrounds.
       </li>
-      
     </ul>
-    
-    <h2>This semester</h2>
-        <strong>Classes:</strong>
 
+    <h2>This semester</h2>
+
+    <strong>Classes:</strong>
+    <ul>
+      <li>Abstract Algebra</li>
+      <li>Linear Algebra II</li>
+      <li>Physics Mechanics</li>
+    </ul>
+
+    <strong>Research:</strong>
+    <ul>
+      <li>Knot Theory</li>
+    </ul>
+
+    <strong>Independent Study:</strong>
     <ul>
       <li>
-        Abstract Algebra
+        Reading <em>Mathematics You Missed That You Need for Grad School</em>
+        &amp; <em>Learning How to Learn</em>
       </li>
+    </ul>
 
-      <li>
-        Linear Algebra II
-      </li>
+  </section>
 
-      <li>
-        Physics Mechanics
-      </li>
-
-        <strong>Research:</strong>
-      <li>
-        Knot Theory
-      </li>
-      
-        <strong>Independent Study:</strong>
-        <li>
-        Reading <em>Mathematics You Missed That You need for Grad School</em> & <em>Learning How to Learn</em>
-        </li>
-    
-
-
+</div>
