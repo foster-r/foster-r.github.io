@@ -81,3 +81,77 @@ p {
   object-fit: cover;
   border-radius: 6px;
 }
+
+
+/* Homepage two-column layout */
+
+.welcome-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 55px;
+  align-items: start;
+  margin-top: 25px;
+  margin-bottom: 45px;
+}
+
+/* Left column */
+
+.welcome-left {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.profile-photo {
+  width: 220px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+  display: block;
+}
+
+.welcome-text h2,
+.interests-section h2,
+.looking-ahead h2 {
+  margin-top: 0;
+  margin-bottom: 18px;
+}
+
+/* Right column */
+
+.interests-section {
+  padding-top: 5px;
+}
+
+.interests-section li {
+  margin-bottom: 14px;
+  line-height: 1.6;
+}
+
+/* Full-width section below */
+
+.looking-ahead {
+  margin-top: 20px;
+  max-width: 900px;
+  line-height: 1.7;
+}
+
+/* Mobile layout */
+
+@media screen and (max-width: 768px) {
+
+  .welcome-layout {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .profile-photo {
+    width: 190px;
+  }
+
+  .looking-ahead {
+    margin-top: 10px;
+  }
+
+}
+
