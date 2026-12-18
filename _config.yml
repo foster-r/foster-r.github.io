@@ -8,9 +8,8 @@ description: >-
 baseurl: ""
 url: ""
 
-<!--
 # Social links
-github_username: your-github-username    -->
+github_username: foster-r 
 
 # Build settings
 theme: minima
