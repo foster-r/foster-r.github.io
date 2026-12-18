@@ -70,7 +70,7 @@ permalink: /
       
     </ul>
     
-    <p>This semester:</p>
+    <h2>This semester</h2>
         <strong>Classes:</strong>
 
     <ul>
@@ -86,12 +86,12 @@ permalink: /
         Physics Mechanics
       </li>
 
-      <<strong>Research:</strong>
+        <strong>Research:</strong>
       <li>
         Knot Theory Research
       </li>
       
-      <<strong>Independent study:</strong>
+        <strong>Independent study:</strong>
         Reading "Mathematics You Missed That You need for Grad School" & "Learning How to Learn"
       </li>
 
