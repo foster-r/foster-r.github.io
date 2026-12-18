@@ -22,7 +22,7 @@ I'm an undergraduate mathematics student interested in continuing to explore mat
 
 I am particularly interested in exploring:
 
-- **Pure Mathematics:** Developing a deeper understanding of abstract mathematical structures
+- **Pure Mathematics:** Developing a deeper understanding of abstract mathematical structures.
 - **Mathematics Education:** Exploring how students learn mathematics and how mathematical ideas can be communicated meaningfully.
 - **Access and Belonging in Mathematics:** Considering how mathematical communities can become more welcoming and accessible to students from different backgrounds.
 
