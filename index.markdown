@@ -70,20 +70,20 @@ permalink: /
       
     </ul>
     
-    <p>What I'm up to:</p>
+    <p>This semester:</p>
     <p>Classes:</p>
 
     <ul>
       <li>
-        <strong>Abstract Algebra:</strong>
+        <strong>Abstract Algebra</strong>
       </li>
 
       <li>
-        <strong>Linear Algebra II:</strong>
+        <strong>Linear Algebra II</strong>
       </li>
 
       <li>
-        <strong>Physics Mechanics II:</strong>
+        <strong>Physics Mechanics II</strong>
       </li>
 
       <p>Research: </p>
@@ -91,8 +91,8 @@ permalink: /
         <strong> Knot Theory Research:</strong>
       </li>
       
-      <li>
-        <strong>Independent study reading "Mathematics You Missed That You need for Grad School" & "Learning How to Learn":</strong>
+      <p>Independent Study: </p>
+        <strong>Reading "Mathematics You Missed That You need for Grad School" & "Learning How to Learn":</strong>
       </li>
 
 
