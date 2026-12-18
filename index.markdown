@@ -92,7 +92,7 @@ permalink: /
       </li>
       
         <strong>Independent Study:</strong>
-        Reading *Mathematics You Missed That You need for Grad School* & *Learning How to Learn*
+        Reading <em>Mathematics You Missed That You need for Grad School</em> & <em>Learning How to Learn</em>
     
 
 
