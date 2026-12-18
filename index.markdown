@@ -83,12 +83,12 @@ permalink: /
       </li>
 
       <li>
-        <strong>Physics Mechanics II</strong>
+        <strong>Physics Mechanics</strong>
       </li>
 
       <p>Research: </p>
       <li>
-        <strong> Knot Theory Research:</strong>
+        <strong> Knot Theory Research</strong>
       </li>
       
       <p>Independent Study: </p>
