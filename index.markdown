@@ -67,12 +67,37 @@ permalink: /
         more welcoming and accessible to students from
         different backgrounds.
       </li>
+      
     </ul>
+    
+    <p>What I'm up to:</p>
+    <p>Classes:</p>
+
+    <ul>
+      <li>
+        <strong>Abstract Algebra:</strong>
+      </li>
+
+      <li>
+        <strong>Linear Algebra II:</strong>
+      </li>
+
+      <li>
+        <strong>Physics Mechanics II:</strong>
+      </li>
+
+      <p>Research: </p>
+      <li>
+        <strong> Knot Theory Research:</strong>
+      </li>
+      
+      <li>
+        <strong>Independent study reading "Mathematics You Missed That You need for Grad School" & "Learning How to Learn":</strong>
+      </li>
+
 
   </section>
 
 </div>
 
-
-<!-- THIS IS HOW YOU COMMENT SOMETHING OUT -->
 
