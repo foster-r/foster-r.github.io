@@ -96,8 +96,3 @@ permalink: /
       </li>
 
 
-  </section>
-
-</div>
-
-
