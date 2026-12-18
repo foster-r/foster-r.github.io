@@ -93,6 +93,6 @@ permalink: /
       
         <strong>Independent study:</strong>
         Reading "Mathematics You Missed That You need for Grad School" & "Learning How to Learn"
-      </li>
+    
 
 
