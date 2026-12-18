@@ -8,8 +8,9 @@ description: >-
 baseurl: ""
 url: ""
 
+<!--
 # Social links
-github_username: your-github-username
+github_username: your-github-username    -->
 
 # Build settings
 theme: minima
