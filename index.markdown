@@ -71,28 +71,28 @@ permalink: /
     </ul>
     
     <p>This semester:</p>
-    <p>Classes:</p>
+        <strong>Classes:</strong>
 
     <ul>
       <li>
-        <strong>Abstract Algebra</strong>
+        Abstract Algebra
       </li>
 
       <li>
-        <strong>Linear Algebra II</strong>
+        Linear Algebra II
       </li>
 
       <li>
-        <strong>Physics Mechanics</strong>
+        Physics Mechanics
       </li>
 
-      <p>Research: </p>
+      <<strong>Research:</strong>
       <li>
-        <strong> Knot Theory Research</strong>
+        Knot Theory Research
       </li>
       
-      <p>Independent Study: </p>
-        <strong>Reading "Mathematics You Missed That You need for Grad School" & "Learning How to Learn":</strong>
+      <<strong>Independent study:</strong>
+        Reading "Mathematics You Missed That You need for Grad School" & "Learning How to Learn"
       </li>
 
 
