@@ -3,3 +3,5 @@ create a file name it blank.markdown
 add contents
 add blank.markdown to configue.yml
 done
+
+<!-- THIS IS HOW YOU COMMENT SOMETHING OUT -->
