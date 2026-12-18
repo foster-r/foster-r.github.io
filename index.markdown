@@ -14,7 +14,7 @@ permalink: /
          class="profile-photo">
 
     <div class="welcome-text">
-      <h2>Hello, I'm Rachel Foster.</h2>
+      <h2>Hello, I'm Rachel Foster</h2>
 
       <p>
         I'm an undergraduate mathematics student interested
