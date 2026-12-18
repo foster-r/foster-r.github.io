@@ -21,6 +21,21 @@ permalink: /
         in continuing to explore mathematics beyond my
         undergraduate education.
       </p>
+
+        <p>
+    My interest in mathematics extends beyond the study of
+    individual concepts and techniques. I am drawn to the
+    ways mathematical ideas connect, the questions they
+    raise, and the different ways they can be understood
+    and communicated.
+  </p>
+
+  <p>
+    As I continue my undergraduate studies, I am interested
+    in deepening my understanding of mathematics through
+    coursework, independent exploration, and mathematical
+    inquiry.
+  </p>
     </div>
 
   </section>
@@ -59,24 +74,5 @@ permalink: /
 </div>
 
 
-<!-- FULL-WIDTH SECTION BELOW THE COLUMNS -->
-<section class="looking-ahead">
+<!-- THIS IS HOW YOU COMMENT SOMETHING OUT -->
 
-  <h2>Looking Ahead</h2>
-
-  <p>
-    My interest in mathematics extends beyond the study of
-    individual concepts and techniques. I am drawn to the
-    ways mathematical ideas connect, the questions they
-    raise, and the different ways they can be understood
-    and communicated.
-  </p>
-
-  <p>
-    As I continue my undergraduate studies, I am interested
-    in deepening my understanding of mathematics through
-    coursework, independent exploration, and mathematical
-    inquiry.
-  </p>
-
-</section>
